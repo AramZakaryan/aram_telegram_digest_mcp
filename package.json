@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "prebuilt-tdlib": "0.1008071.0",
+    "tdl": "8.1.0",
+    "zod": "4.6.7"
+  },
+  "name": "aram_telegram_digest_mcp",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}

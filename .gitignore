@@ -1,0 +1,5 @@
+node_modules/
+.local/
+.codex/config.toml
+.env*
+.DS_Store
